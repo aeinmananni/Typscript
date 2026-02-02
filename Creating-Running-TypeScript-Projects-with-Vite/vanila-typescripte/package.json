@@ -1,0 +1,22 @@
+{
+  "name": "vanila-typescripte",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rimraf dist",
+    "build:watch": "tsc --watch",
+    "serve": "nodemon dist/index.js",
+    "dev": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/index.js && nodemon dist/index.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "rimraf": "^6.1.2",
+    "typescript": "^5.9.3",
+    "wait-on": "^9.0.3"
+  }
+}

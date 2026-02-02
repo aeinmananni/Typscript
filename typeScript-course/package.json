@@ -1,0 +1,38 @@
+{
+  "scripts": {
+    "clean": "rimraf dist",
+    "build:watch": "tsc --watch",
+    "serve": "nodemon dist/index.js",
+    "object": "nodemon dist/object.js",
+    "enum": "nodemon dist/enum.js",
+    "literal-types": "nodemon dist/literal-type.js",
+    "functions": "nodemon dist/functions.js",
+    "caculator": "nodemon dist/project/calculatore/calculatore.js",
+    "test": "jest --config jest.config.ts",
+    "dev": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/index.js && nodemon dist/index.js\"",
+    "dev:class": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/class/class.js && nodemon dist/class/class.js\"",
+    "dev:getter_setter": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/class/gtter_setter.js && nodemon dist/class/gtter_setter.js\"",
+    "dev:inhritence": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/class/inhritence.js && nodemon dist/class/inhritence.js\"",
+    "dev:interface": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/class/interface.js && nodemon dist/class/interface.js\"",
+    "dev:Advanced-Types": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/More-on-Type-Guards.js && nodemon dist/Advanced-Types/More-on-Type-Guards.js\"",
+    "dev:Discriminated-Unions": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/Discriminated-Unions.js && nodemon dist/Advanced-Types/Discriminated-Unions.js\"",
+    "dev:Type-Guards-via-instanceof": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/Type-Guards-via-instanceof.js && nodemon dist/Advanced-Types/Type-Guards-via-instanceof.js\"",
+    "dev:Function-Overloads": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/Function-Overloads.js && nodemon dist/Advanced-Types/Function-Overloads.js\"",
+    "dev:Making-Sense-of-Index-Types": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/Making-Sense-of-Index-Types.js && nodemon dist/Advanced-Types/Making-Sense-of-Index-Types.js\"",
+    "dev:Revisiting-the-Record-Type": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/Advanced-Types/Revisiting-the-Record-Type.js && nodemon dist/Advanced-Types/Revisiting-the-Record-Type.js\"",
+    "dev:generics": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/08-Generic-Types/generics.js && nodemon dist/08-Generic-Types/generics.js\"",
+    "dev:ClassesAndGenerics": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/09-Classes-and-Generics-Demo-Project/index.js && nodemon dist/09-Classes-and-Generics-Demo-Project/index.js\"",
+    "dev:ECMAScript-Decorators": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/11-ECMAScript-Decorators/index.js && nodemon dist/11-ECMAScript-Decorators/index.js\"",
+    "dev:Experimental-Decorators": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/12-Experimental-Decorators/index.js && nodemon dist/12-Experimental-Decorators/index.js\"",
+    "dev:Modules-Namespaces": "npm run clean && concurrently -k -n tsc,serve \"npm run build:watch\" \"wait-on dist/14-Modules-Namespaces/index.js && nodemon dist/14-Modules-Namespaces/index.js\""
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "concurrently": "^9.2.1",
+    "rimraf": "^6.0.1",
+    "wait-on": "^9.0.3"
+  }
+}

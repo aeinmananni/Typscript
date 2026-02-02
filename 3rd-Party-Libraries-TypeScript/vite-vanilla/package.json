@@ -1,0 +1,21 @@
+{
+  "name": "vite-vanilla",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.23",
+    "typescript": "~5.8.3",
+    "vite": "^7.1.6"
+  },
+  "dependencies": {
+    "@types/node": "^25.0.10",
+    "lodash": "^4.17.23",
+    "zod": "^4.3.6"
+  }
+}

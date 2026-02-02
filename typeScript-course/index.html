@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      src="/dist/13-Practice-Time-Let-build-a-Drag-and-DropProject/index.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <!-- <form id="form">
+      <label for="user_name">user_name</label>
+      <input id="user_name" />
+      <button>Submit</button>
+    </form> -->
+
+    <template id="project-input">
+      <form>
+        <legend>Completed Form</legend>
+        <div class="form-control">
+          <label for="title">title : </label>
+          <input id="title" placeholder="Please write Title..." />
+        </div>
+
+        <div class="form-control">
+          <label for="pepole">pepole : </label>
+          <input
+            type="number"
+            id="pepole"
+            placeholder="Please write pepole..."
+            step="1"
+            min="0"
+            max="10"
+          />
+        </div>
+        <div class="form-control">
+          <label for="description">description : </label>
+          <textarea
+            id="description"
+            placeholder="Please write description..."
+            rows="8"
+          ></textarea>
+        </div>
+        <button type="submit">ADD PROJECT</button>
+      </form>
+    </template>
+
+    <template id="single-project">
+      <li></li>
+    </template>
+    <div class="perent">
+      <template id="project-list">
+        <div class="parent">
+          <section class="projects">
+            <header>
+              <h2></h2>
+            </header>
+            <ul></ul>
+          </section>
+        </div>
+      </template>
+    </div>
+
+    <div id="app"></div>
+  </body>
+</html>
